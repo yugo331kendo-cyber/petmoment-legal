@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pet moment — Support</title>
+<style>
+  :root {
+    --cream: #F5EDD9;
+    --cream-dark: #E8DEC4;
+    --ink: #2A241E;
+    --ink-muted: #6E5F4F;
+    --accent: #C2685A;
+    --paper: #FBF8F1;
+    --border: #BAAE94;
+    --tape: #F4DA84;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(180deg, var(--cream) 0%, var(--cream-dark) 100%);
+    color: var(--ink);
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+  .container { max-width: 760px; margin: 0 auto; padding: 48px 24px 96px; }
+  header { text-align: center; margin-bottom: 32px; }
+  header h1 { font-size: 32px; margin: 0 0 8px; letter-spacing: 0.02em; }
+  header .subtitle { color: var(--ink-muted); font-size: 14px; }
+  .tabs {
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+    margin: 32px 0 24px; border-bottom: 1px solid var(--border); padding-bottom: 16px;
+  }
+  .tab {
+    appearance: none; border: 1px solid var(--border);
+    background: var(--paper); color: var(--ink);
+    padding: 8px 16px; border-radius: 999px; font-size: 14px;
+    cursor: pointer; font-family: inherit; transition: background 0.15s, color 0.15s;
+  }
+  .tab:hover { background: var(--cream); }
+  .tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .panel { display: none; }
+  .panel.active { display: block; }
+  .card {
+    background: var(--paper); border: 1px solid var(--border);
+    border-radius: 8px; padding: 28px 28px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.04); margin-bottom: 20px;
+  }
+  .card h2 { font-size: 18px; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  details { margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px dashed var(--border); }
+  details:last-child { border-bottom: none; }
+  details > summary {
+    cursor: pointer; font-weight: 600; padding: 6px 0; outline: none;
+    list-style: none; display: flex; justify-content: space-between; align-items: center;
+  }
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary::after { content: "+"; color: var(--accent); font-size: 22px; line-height: 1; }
+  details[open] > summary::after { content: "−"; }
+  details > p { margin: 8px 0 0; color: var(--ink-muted); font-size: 15px; }
+  .contact { text-align: center; }
+  .contact a {
+    display: inline-block; margin-top: 8px; padding: 10px 22px;
+    background: var(--accent); color: #fff; text-decoration: none; border-radius: 999px;
+    font-weight: 600;
+  }
+  footer { text-align: center; color: var(--ink-muted); font-size: 13px; margin-top: 40px; }
+  footer a { color: var(--accent); }
+  @media (max-width: 480px) {
+    .container { padding: 24px 16px 64px; }
+    header h1 { font-size: 24px; }
+    .card { padding: 20px 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Pet moment — Support</h1>
+    <div class="subtitle">困った時は、まずこちらをご確認ください</div>
+  </header>
+
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-tab="ja">日本語</button>
+    <button class="tab" data-tab="en">English</button>
+    <button class="tab" data-tab="ko">한국어</button>
+    <button class="tab" data-tab="zh-Hant">繁體中文</button>
+    <button class="tab" data-tab="zh-Hans">简体中文</button>
+  </div>
+
+  <!-- JA -->
+  <section class="panel active" id="ja">
+    <div class="card">
+      <h2>よくあるご質問</h2>
+      <details><summary>動画を読み込んでも結果が出ません</summary>
+        <p>動画に犬または猫が映っていない場合、AIが対象を検出できず結果が出ない事があります。明るい場所で、ペットがフレーム内に入っている動画でお試しください。それでも改善しない場合は、アプリの再起動・OSのアップデートをご確認ください。</p>
+      </details>
+      <details><summary>ベストショットの精度が低いと感じます</summary>
+        <p>Pet momentのAIは、あなたが「好き / そうでもない」と評価するほど精度が上がっていく仕組みです。15回ほど評価を続けると、明らかに精度が変わってくるのを体感していただけます。</p>
+      </details>
+      <details><summary>サブスクリプションを解約したい</summary>
+        <p>iPhoneの「設定」アプリ → ご自身の名前(Apple ID)→「サブスクリプション」→「Pet moment」→「サブスクリプションをキャンセル」から解約できます。アプリ内では解約できないAppleの仕様です。</p>
+      </details>
+      <details><summary>データはサーバーに送信されますか?</summary>
+        <p>いいえ。動画・写真・評価データは全てあなたのiPhone内のみで処理され、外部サーバーへ送信されることはありません。詳細は<a href="../">プライバシーポリシー</a>をご確認ください。</p>
+      </details>
+      <details><summary>対応している動物は?</summary>
+        <p>現在は犬・猫に最適化しています。今後の対応動物拡張については、ご要望をいただきながら検討してまいります。</p>
+      </details>
+      <details><summary>返金してほしい</summary>
+        <p>サブスクリプションの返金はAppleが管理しています。<a href="https://reportaproblem.apple.com/" target="_blank">reportaproblem.apple.com</a> からApple宛にご申請ください。</p>
+      </details>
+    </div>
+    <div class="card contact">
+      <h2>お問い合わせ</h2>
+      <p>FAQで解決しない場合は、お気軽にメールでご連絡ください。<br/>不具合のご報告では、iOSバージョン・端末モデルもお知らせください。</p>
+      <a href="mailto:you.ri21713@gmail.com">you.ri21713@gmail.com</a>
+    </div>
+  </section>
+
+  <!-- EN -->
+  <section class="panel" id="en">
+    <div class="card">
+      <h2>Frequently Asked Questions</h2>
+      <details><summary>The app loads my video but no results appear</summary>
+        <p>If the video doesn't contain a dog or cat clearly visible, the AI may not detect a subject. Try a video with good lighting and your pet in the frame. If the issue persists, restart the app or check for an iOS update.</p>
+      </details>
+      <details><summary>The best-shot picks don't feel right</summary>
+        <p>Pet moment's AI improves the more you tap "love it" or "not really." After about 15 ratings, you'll notice a clear shift toward your taste.</p>
+      </details>
+      <details><summary>How do I cancel my subscription?</summary>
+        <p>Open Settings on your iPhone → tap your name (Apple ID) → Subscriptions → Pet moment → Cancel Subscription. Cancellation is handled by Apple, not in the app.</p>
+      </details>
+      <details><summary>Is my data sent to a server?</summary>
+        <p>No. All videos, photos, and rating data are processed entirely on your iPhone. Nothing is uploaded. See our <a href="../">Privacy Policy</a> for details.</p>
+      </details>
+      <details><summary>Which pets are supported?</summary>
+        <p>Currently optimized for dogs and cats. Support for other animals may follow based on user requests.</p>
+      </details>
+      <details><summary>I'd like a refund</summary>
+        <p>Subscription refunds are handled by Apple. Visit <a href="https://reportaproblem.apple.com/" target="_blank">reportaproblem.apple.com</a> to request one.</p>
+      </details>
+    </div>
+    <div class="card contact">
+      <h2>Contact</h2>
+      <p>If the FAQ doesn't help, please email us.<br/>For bug reports, include your iOS version and device model.</p>
+      <a href="mailto:you.ri21713@gmail.com">you.ri21713@gmail.com</a>
+    </div>
+  </section>
+
+  <!-- KO -->
+  <section class="panel" id="ko">
+    <div class="card">
+      <h2>자주 묻는 질문</h2>
+      <details><summary>영상을 불러왔는데 결과가 나오지 않습니다</summary>
+        <p>영상에 강아지나 고양이가 뚜렷하게 보이지 않을 경우 AI가 피사체를 감지하지 못할 수 있습니다. 밝은 환경에서, 반려동물이 화면 안에 들어와 있는 영상으로 다시 시도해 주세요. 그래도 안 될 경우 앱 재시작 또는 iOS 업데이트를 확인해 주세요.</p>
+      </details>
+      <details><summary>베스트샷 정확도가 낮게 느껴집니다</summary>
+        <p>Pet moment의 AI는 "좋아요 / 별로예요" 평가를 누를수록 정확도가 올라갑니다. 약 15회 정도 평가를 쌓으면 분명히 달라지는 것을 체감하실 수 있습니다.</p>
+      </details>
+      <details><summary>구독을 해지하고 싶어요</summary>
+        <p>iPhone 「설정」 → 본인 이름(Apple ID) → 「구독」 → 「Pet moment」 → 「구독 취소」에서 해지할 수 있습니다. Apple의 정책상 앱 내에서는 해지할 수 없습니다.</p>
+      </details>
+      <details><summary>데이터가 서버로 전송되나요?</summary>
+        <p>아니요. 영상·사진·평가 데이터는 모두 사용자의 iPhone 안에서만 처리되며, 외부로 전송되지 않습니다. 자세한 내용은 <a href="../">개인정보 처리방침</a>을 확인해 주세요.</p>
+      </details>
+      <details><summary>지원되는 동물은?</summary>
+        <p>현재는 강아지와 고양이에 최적화되어 있습니다. 다른 동물 지원은 사용자 의견을 받아 검토할 예정입니다.</p>
+      </details>
+      <details><summary>환불을 원합니다</summary>
+        <p>구독 환불은 Apple이 관리합니다. <a href="https://reportaproblem.apple.com/" target="_blank">reportaproblem.apple.com</a>에서 Apple에 직접 신청해 주세요.</p>
+      </details>
+    </div>
+    <div class="card contact">
+      <h2>문의</h2>
+      <p>FAQ에서 해결되지 않으시면 부담없이 이메일로 연락 주세요.<br/>불편 신고 시 iOS 버전과 기기 모델을 함께 알려주세요.</p>
+      <a href="mailto:you.ri21713@gmail.com">you.ri21713@gmail.com</a>
+    </div>
+  </section>
+
+  <!-- TC -->
+  <section class="panel" id="zh-Hant">
+    <div class="card">
+      <h2>常見問題</h2>
+      <details><summary>影片讀取後沒有出現結果</summary>
+        <p>若影片中沒有清楚的狗或貓，AI 可能無法偵測到對象。請於明亮環境、確認毛孩在畫面內的影片再試一次。若仍未改善，請嘗試重新啟動 App 或更新 iOS。</p>
+      </details>
+      <details><summary>覺得 AI 挑出的最佳照片不夠準</summary>
+        <p>Pet moment 的 AI 會隨著你按「喜歡 / 還好」的次數越多而越精準。大約累積 15 次評分後，就能明顯感覺到變化。</p>
+      </details>
+      <details><summary>如何取消訂閱？</summary>
+        <p>iPhone「設定」→ 你的姓名（Apple ID）→「訂閱項目」→「Pet moment」→「取消訂閱」即可。依 Apple 規定無法在 App 內取消。</p>
+      </details>
+      <details><summary>資料會傳到伺服器嗎？</summary>
+        <p>不會。所有影片、照片、評分資料都只在你的 iPhone 中處理，不會傳出去。詳情請見<a href="../">隱私權政策</a>。</p>
+      </details>
+      <details><summary>支援哪些動物？</summary>
+        <p>目前針對狗與貓做了最佳化。其他動物的支援會依使用者回饋逐步評估。</p>
+      </details>
+      <details><summary>我想退款</summary>
+        <p>訂閱退款由 Apple 管理，請至 <a href="https://reportaproblem.apple.com/" target="_blank">reportaproblem.apple.com</a> 向 Apple 申請。</p>
+      </details>
+    </div>
+    <div class="card contact">
+      <h2>聯絡我們</h2>
+      <p>常見問題若無法解決，歡迎來信。<br/>若為錯誤回報，請附上 iOS 版本與裝置型號。</p>
+      <a href="mailto:you.ri21713@gmail.com">you.ri21713@gmail.com</a>
+    </div>
+  </section>
+
+  <!-- SC -->
+  <section class="panel" id="zh-Hans">
+    <div class="card">
+      <h2>常见问题</h2>
+      <details><summary>视频读取后没有出现结果</summary>
+        <p>若视频中没有清楚的狗或猫，AI 可能无法检测到对象。请在明亮环境、确认宠物在画面内的视频中再试一次。若仍未改善，请尝试重启 App 或更新 iOS。</p>
+      </details>
+      <details><summary>觉得 AI 挑出的最佳照片不够准</summary>
+        <p>Pet moment 的 AI 会随着你按「喜欢 / 一般」的次数越多而越精准。大约累计 15 次评分后，就能明显感觉到变化。</p>
+      </details>
+      <details><summary>如何取消订阅？</summary>
+        <p>iPhone「设置」→ 你的姓名（Apple ID）→「订阅」→「Pet moment」→「取消订阅」即可。依 Apple 规定无法在 App 内取消。</p>
+      </details>
+      <details><summary>数据会传到服务器吗？</summary>
+        <p>不会。所有视频、照片、评分数据都只在你的 iPhone 中处理，不会传出去。详情请见<a href="../">隐私政策</a>。</p>
+      </details>
+      <details><summary>支持哪些动物？</summary>
+        <p>目前针对狗与猫做了优化。其他动物的支持会根据用户反馈逐步评估。</p>
+      </details>
+      <details><summary>我想退款</summary>
+        <p>订阅退款由 Apple 管理，请至 <a href="https://reportaproblem.apple.com/" target="_blank">reportaproblem.apple.com</a> 向 Apple 申请。</p>
+      </details>
+    </div>
+    <div class="card contact">
+      <h2>联系我们</h2>
+      <p>常见问题若无法解决，欢迎来信。<br/>如为故障报告，请附上 iOS 版本与设备型号。</p>
+      <a href="mailto:you.ri21713@gmail.com">you.ri21713@gmail.com</a>
+    </div>
+  </section>
+
+  <footer>
+    <a href="../">Privacy Policy</a> · © Pet moment
+  </footer>
+</div>
+
+<script>
+  const tabs = document.querySelectorAll('.tab');
+  const panels = document.querySelectorAll('.panel');
+  function activate(id) {
+    tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === id));
+    panels.forEach(p => p.classList.toggle('active', p.id === id));
+    history.replaceState(null, '', '#' + id);
+  }
+  tabs.forEach(t => t.addEventListener('click', () => activate(t.dataset.tab)));
+  const initial = location.hash.replace('#', '');
+  if (initial && document.getElementById(initial)) activate(initial);
+</script>
+</body>
+</html>
