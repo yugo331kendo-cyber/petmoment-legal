@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pet moment — Privacy Policy</title>
+<style>
+  :root {
+    --cream: #F5EDD9;
+    --cream-dark: #E8DEC4;
+    --ink: #2A241E;
+    --ink-muted: #6E5F4F;
+    --accent: #C2685A;
+    --paper: #FBF8F1;
+    --border: #BAAE94;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", "Segoe UI", Roboto, sans-serif;
+    background: linear-gradient(180deg, var(--cream) 0%, var(--cream-dark) 100%);
+    color: var(--ink);
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 32px;
+  }
+  header h1 {
+    font-size: 32px;
+    margin: 0 0 8px;
+    letter-spacing: 0.02em;
+  }
+  header .updated {
+    color: var(--ink-muted);
+    font-size: 14px;
+  }
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin: 32px 0 24px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 16px;
+  }
+  .tab {
+    appearance: none;
+    border: 1px solid var(--border);
+    background: var(--paper);
+    color: var(--ink);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.15s, color 0.15s;
+  }
+  .tab:hover { background: var(--cream); }
+  .tab.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  .panel {
+    display: none;
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 32px 28px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  }
+  .panel.active { display: block; }
+  .panel h2 {
+    font-size: 20px;
+    margin: 28px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--border);
+  }
+  .panel h2:first-child { margin-top: 0; }
+  .panel p { margin: 0 0 14px; }
+  .panel ul { padding-left: 22px; margin: 0 0 14px; }
+  .panel li { margin-bottom: 6px; }
+  .panel strong { color: var(--accent); }
+  .panel a { color: var(--accent); }
+  footer {
+    text-align: center;
+    color: var(--ink-muted);
+    font-size: 13px;
+    margin-top: 48px;
+  }
+  @media (max-width: 480px) {
+    .container { padding: 24px 16px 64px; }
+    header h1 { font-size: 24px; }
+    .panel { padding: 20px 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>Pet moment — Privacy Policy</h1>
+    <div class="updated">Last updated: 2026-05-05</div>
+  </header>
+
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-tab="ja">日本語</button>
+    <button class="tab" data-tab="en">English</button>
+    <button class="tab" data-tab="ko">한국어</button>
+    <button class="tab" data-tab="zh-Hant">繁體中文</button>
+    <button class="tab" data-tab="zh-Hans">简体中文</button>
+  </div>
+
+  <section class="panel active" id="ja">
+    <h2>1. はじめに</h2>
+    <p>PetMoment（以下「本アプリ」）は、ユーザーのプライバシーを最優先に設計されています。本ポリシーは、本アプリがどのような情報を扱うかを説明します。</p>
+    <h2>2. 収集する情報</h2>
+    <p><strong>本アプリは、お客様の個人情報を一切収集・送信しません。</strong></p>
+    <p>本アプリは以下の情報を<strong>端末内のみ</strong>で扱います:</p>
+    <ul>
+      <li>ユーザーが選択した動画の解析データ</li>
+      <li>解析結果として生成された画像</li>
+      <li>写真に対する評価データ（学習機能用）</li>
+      <li>利用履歴（解析セッション）</li>
+    </ul>
+    <p>これらのデータは、お客様の iPhone 内に保存され、外部サーバーへ送信されることはありません。</p>
+    <h2>3. 写真ライブラリへのアクセス</h2>
+    <p>本アプリは、動画の選択および結果画像の保存のために、写真ライブラリへのアクセス許可を求めます。</p>
+    <ul>
+      <li><strong>読み取り</strong>: 解析対象の動画を選択するため</li>
+      <li><strong>書き込み</strong>: 抽出された写真を保存するため</li>
+    </ul>
+    <p>これらのアクセスは、お客様が明示的にアプリ内で操作した時のみ発生し、バックグラウンドでの自動アクセスはありません。</p>
+    <h2>4. AI 処理について</h2>
+    <p>本アプリの AI 処理（動物検出、画像分析、特徴量抽出、背景透過等）はすべて、Apple の標準フレームワーク（Vision、Core Image 等）を使用し、<strong>お客様の端末内で完結</strong>します。クラウド AI や外部 API の利用はありません。</p>
+    <h2>5. 第三者サービス</h2>
+    <p>本アプリは、第三者の分析・広告・トラッキングサービスを一切使用していません。</p>
+    <h2>6. 子どものプライバシー</h2>
+    <p>本アプリは特定の年齢層を対象としていませんが、個人情報を収集していないため、年齢に関する制限はありません。</p>
+    <h2>7. ポリシーの変更</h2>
+    <p>本ポリシーは更新される場合があります。重要な変更がある場合は、本アプリのアップデートを通じてお知らせします。</p>
+    <h2>8. お問い合わせ</h2>
+    <p>ご質問がある場合は、下記までご連絡ください: <a href="mailto:you.ri21713@gmail.com">you.ri21713@gmail.com</a></p>
+  </section>
+
+  <section class="panel" id="en">
+    <h2>1. Introduction</h2>
+    <p>PetMoment ("the App") is designed with privacy as a top priority. This policy describes what information the App handles.</p>
+    <h2>2. Information We Collect</h2>
+    <p><strong>The App does not collect or transmit any personal information.</strong></p>
+    <p>The App handles the following data <strong>on your device only</strong>:</p>
+    <ul>
+      <li>Analysis data of videos you select</li>
+      <li>Images generated as analysis results</li>
+      <li>Rating data for photos (used for learning features)</li>
+      <li>Usage history (analysis sessions)</li>
+    </ul>
+    <p>This data is stored on your iPhone and is never transmitted to external servers.</p>
+    <h2>3. Photo Library Access</h2>
+    <p>The App requests access to your photo library to select videos and save resulting images.</p>
+    <ul>
+      <li><strong>Read</strong>: To select videos for analysis</li>
+      <li><strong>Write</strong>: To save extracted photos</li>
+    </ul>
+    <p>Access occurs only when you explicitly perform these actions in the App. There is no automatic background access.</p>
+    <h2>4. AI Processing</h2>
+    <p>All AI processing in the App (animal detection, image analysis, feature extraction, background removal, etc.) uses Apple's standard frameworks (Vision, Core Image, etc.) and <strong>runs entirely on your device</strong>. No cloud AI or external APIs are used.</p>
+    <h2>5. Third-Party Services</h2>
+    <p>The App does not use any third-party analytics, advertising, or tracking services.</p>
+    <h2>6. Children's Privacy</h2>
+    <p>The App does not target a specific age group. Since we do not collect any personal information, there are no age restrictions.</p>
+    <h2>7. Changes to This Policy</h2>
+    <p>This policy may be updated from time to time. Important changes will be communicated through App updates.</p>
+    <h2>8. Contact</h2>
+    <p>For questions, please contact: <a href="mailto:you.ri21713@gmail.com">you.ri21713@gmail.com</a></p>
+  </section>
+
+  <section class="panel" id="ko">
+    <h2>1. 소개</h2>
+    <p>PetMoment("본 앱")는 사용자의 프라이버시를 최우선으로 설계되었습니다. 본 정책은 본 앱이 어떤 정보를 다루는지 설명합니다.</p>
+    <h2>2. 수집하는 정보</h2>
+    <p><strong>본 앱은 사용자의 개인정보를 일체 수집·전송하지 않습니다.</strong></p>
+    <p>본 앱은 다음 데이터를 <strong>기기 내에서만</strong> 처리합니다:</p>
+    <ul>
+      <li>사용자가 선택한 영상의 분석 데이터</li>
+      <li>분석 결과로 생성된 이미지</li>
+      <li>사진에 대한 평가 데이터 (학습 기능용)</li>
+      <li>이용 기록 (분석 세션)</li>
+    </ul>
+    <p>이 데이터는 사용자의 iPhone 내에 저장되며, 외부 서버로 전송되지 않습니다.</p>
+    <h2>3. 사진 라이브러리 접근</h2>
+    <p>본 앱은 영상 선택 및 결과 이미지 저장을 위해 사진 라이브러리 접근 권한을 요청합니다.</p>
+    <ul>
+      <li><strong>읽기</strong>: 분석 대상 영상 선택을 위해</li>
+      <li><strong>쓰기</strong>: 추출된 사진 저장을 위해</li>
+    </ul>
+    <p>이러한 접근은 사용자가 앱 내에서 명시적으로 조작할 때만 발생하며, 백그라운드 자동 접근은 없습니다.</p>
+    <h2>4. AI 처리에 대해</h2>
+    <p>본 앱의 모든 AI 처리(동물 감지, 이미지 분석, 특징 추출, 배경 투명화 등)는 Apple의 표준 프레임워크(Vision, Core Image 등)를 사용하며, <strong>사용자의 기기 내에서 완결</strong>됩니다. 클라우드 AI나 외부 API의 이용은 없습니다.</p>
+    <h2>5. 제3자 서비스</h2>
+    <p>본 앱은 제3자 분석・광고・트래킹 서비스를 일체 사용하지 않습니다.</p>
+    <h2>6. 아동 프라이버시</h2>
+    <p>본 앱은 특정 연령층을 대상으로 하지 않으며, 개인정보를 수집하지 않으므로 연령 제한이 없습니다.</p>
+    <h2>7. 정책 변경</h2>
+    <p>본 정책은 갱신될 수 있습니다. 중요한 변경 사항이 있을 경우 본 앱 업데이트를 통해 알려드립니다.</p>
+    <h2>8. 문의</h2>
+    <p>질문이 있는 경우 아래로 연락해 주세요: <a href="mailto:you.ri21713@gmail.com">you.ri21713@gmail.com</a></p>
+  </section>
+
+  <section class="panel" id="zh-Hant">
+    <h2>1. 簡介</h2>
+    <p>PetMoment（「本應用」）以保護用戶隱私為首要設計原則。本政策說明本應用處理哪些資訊。</p>
+    <h2>2. 資訊收集</h2>
+    <p><strong>本應用不收集或傳輸任何個人資訊。</strong></p>
+    <p>本應用僅在<strong>裝置內</strong>處理以下資料:</p>
+    <ul>
+      <li>用戶選擇的影片的分析資料</li>
+      <li>作為分析結果生成的圖像</li>
+      <li>對照片的評價資料（用於學習功能）</li>
+      <li>使用歷史（分析工作階段）</li>
+    </ul>
+    <p>所有資料均儲存在您的 iPhone 中，不會傳輸到任何外部伺服器。</p>
+    <h2>3. 照片庫存取</h2>
+    <p>本應用為選擇影片和儲存結果圖像而請求照片庫存取權限。</p>
+    <ul>
+      <li><strong>讀取</strong>: 選擇待分析影片</li>
+      <li><strong>寫入</strong>: 儲存擷取的照片</li>
+    </ul>
+    <p>僅當您在應用中明確執行操作時才會發生存取。沒有背景自動存取。</p>
+    <h2>4. 關於 AI 處理</h2>
+    <p>本應用的所有 AI 處理（動物偵測、圖像分析、特徵擷取、背景透明化等）均使用 Apple 的標準框架（Vision、Core Image 等），<strong>完全在您的裝置內完成</strong>。不使用任何雲端 AI 或外部 API。</p>
+    <h2>5. 第三方服務</h2>
+    <p>本應用不使用任何第三方分析、廣告或追蹤服務。</p>
+    <h2>6. 兒童隱私</h2>
+    <p>本應用不針對特定年齡層，且不收集任何個人資訊，因此無年齡限制。</p>
+    <h2>7. 政策變更</h2>
+    <p>本政策可能不時更新。重要變更將透過應用更新通知。</p>
+    <h2>8. 聯絡方式</h2>
+    <p>如有任何問題，請聯絡: <a href="mailto:you.ri21713@gmail.com">you.ri21713@gmail.com</a></p>
+  </section>
+
+  <section class="panel" id="zh-Hans">
+    <h2>1. 简介</h2>
+    <p>PetMoment（"本应用"）以保护用户隐私为首要设计原则。本政策说明本应用处理哪些信息。</p>
+    <h2>2. 信息收集</h2>
+    <p><strong>本应用不收集或传输任何个人信息。</strong></p>
+    <p>本应用仅在<strong>设备内</strong>处理以下数据:</p>
+    <ul>
+      <li>用户选择的视频的分析数据</li>
+      <li>作为分析结果生成的图像</li>
+      <li>对照片的评价数据（用于学习功能）</li>
+      <li>使用历史（分析会话）</li>
+    </ul>
+    <p>所有数据均保存在您的 iPhone 中，不会传输到任何外部服务器。</p>
+    <h2>3. 照片库访问</h2>
+    <p>本应用为选择视频和保存结果图像而请求照片库访问权限。</p>
+    <ul>
+      <li><strong>读取</strong>: 选择待分析视频</li>
+      <li><strong>写入</strong>: 保存提取的照片</li>
+    </ul>
+    <p>仅当您在应用中明确执行操作时才会发生访问。没有后台自动访问。</p>
+    <h2>4. 关于 AI 处理</h2>
+    <p>本应用的所有 AI 处理（动物检测、图像分析、特征提取、背景透明化等）均使用 Apple 的标准框架（Vision、Core Image 等），<strong>完全在您的设备内完成</strong>。不使用任何云 AI 或外部 API。</p>
+    <h2>5. 第三方服务</h2>
+    <p>本应用不使用任何第三方分析、广告或跟踪服务。</p>
+    <h2>6. 儿童隐私</h2>
+    <p>本应用不针对特定年龄段，且不收集任何个人信息，因此无年龄限制。</p>
+    <h2>7. 政策变更</h2>
+    <p>本政策可能不时更新。重要变更将通过应用更新通知。</p>
+    <h2>8. 联系方式</h2>
+    <p>如有任何问题，请联系: <a href="mailto:you.ri21713@gmail.com">you.ri21713@gmail.com</a></p>
+  </section>
+
+  <footer>© Pet moment</footer>
+</div>
+
+<script>
+  const tabs = document.querySelectorAll('.tab');
+  const panels = document.querySelectorAll('.panel');
+  function activate(id) {
+    tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === id));
+    panels.forEach(p => p.classList.toggle('active', p.id === id));
+    history.replaceState(null, '', '#' + id);
+    document.documentElement.lang = id === 'zh-Hant' || id === 'zh-Hans' ? id : id;
+  }
+  tabs.forEach(t => t.addEventListener('click', () => activate(t.dataset.tab)));
+  const initial = location.hash.replace('#', '');
+  if (initial && document.getElementById(initial)) activate(initial);
+</script>
+</body>
+</html>
