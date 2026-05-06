@@ -1,0 +1,8 @@
+{
+  "freeVideoLimit": 3,
+  "bonusVideoAfterLearning": 1,
+  "ratingsToCompleteLearning": 15,
+  "personalizationKickIn": 5,
+  "deepLearningThreshold": 30,
+  "fullLearningThreshold": 100
+}
